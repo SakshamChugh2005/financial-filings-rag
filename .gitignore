@@ -1,0 +1,4 @@
+.venv/
+data/raw/*.pdf
+data/processed/*.jsonl
+__pycache__/
