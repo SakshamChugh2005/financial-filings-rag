@@ -2,3 +2,4 @@
 data/raw/*.pdf
 data/processed/*.jsonl
 __pycache__/
+data/processed/faiss.index
